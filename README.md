@@ -1,9 +1,14 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Seobi's&nbsp;Github&fontSize=72)
 
-## 💁‍♂️ About Me
-<b>🙇🏻 도전정신과 소통을 중요시하는 개발자 임경섭입니다.</b>
-- 새로운 도전을 두려워 하지 않아서, 처음 접하는 기술 스택에 대해서도 배우고 프로젝트에 바로 적용시키려 노력합니다.
-- 다양한 툴을 활용하여 적극적으로 소통하려하고, 주도적으로 이끌어내려고 합니다.
+## 👋 About Me
+
+안녕하세요.
+서비스의 안정성과 사용자 경험을 함께 고민하는 프론트엔드 개발자 임경섭입니다.
+
+- React · React Native 기반 서비스 개발 및 운영
+- Backbone.js 레거시 유지보수 및 React 마이그레이션 경험
+- Objective-C SDK, Spring Boot 테스트 서버 구축 등 필요한 기술을 빠르게 습득하여 문제 해결
+- AI 개발 도구(Cursor, Claude)를 활용한 생산성 중심 개발
 
 ## 🛠 Skills
 
@@ -21,6 +26,7 @@
   <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Redux.js-764ABC?style=flat-square&logo=Redux&logoColor=white" />
   <img src ="https://img.shields.io/badge/reactquery-FF4154?&style=flat-square&logo=reactquery&logoColor=white"/>
+  <img src ="https://img.shields.io/badge/Expo-1C2024?&style=flat-square&logo=React&logoColor=white"/>
 </p>
 <p>
   <img src ="https://img.shields.io/badge/Git-F05032?&style=flat-square&logo=Git&logoColor=white"/>
@@ -31,8 +37,29 @@
 </p>
 
 ## ✨GitHub Stats
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=seobi-97&show_icons=true&theme=github_dark)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seobi-97&layout=compact&theme=dark">  [![seobi-97's GitHub stats](https://github-readme-stats.vercel.app/api?username=seobi-97&show_icons=true&theme=dark)](https://github.com/seobi-97/github-readme-stats)
+## 🚀 Featured Projects
+
+### 📱 Artiwork
+
+React Native(Expo) 기반 작가의 작업 과정 기록, 공모 일정을 한눈에 확인할 수 있는 앱
+
+### 🏠 Smart Home SDK
+
+Objective-C 기반 LGHV SDK 개발(Spring Boot, TestFlight)
+
+### 📺 Disney Bundle, My Menu renual
+
+Backbone.js → React 마이그레이션 프로젝트
+
+Disney Bundle 추가
+My Menu 리뉴얼 개발
+
+## 📝 Latest Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
 ## 🤔 Contact
 
