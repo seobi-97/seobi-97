@@ -17,4 +17,4 @@ jobs:
 
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://velog.io/rss/@seobi-97"
+          feed_list: "https://v2.velog.io/rss/seobi-97"
