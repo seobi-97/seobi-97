@@ -59,6 +59,11 @@ My Menu 리뉴얼 개발
 ## 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [아티워크&lpar;Artiwork&rpar; 개발기 - 2. MongoDB를 껐는데 AWS 비용은 왜 폭증했을까? 서버 구조 단순화와 300달러 환불 후기](https://velog.io/@seobi-97/%EC%95%84%ED%8B%B0%EC%9B%8C%ED%81%ACArtiwork-%EA%B0%9C%EB%B0%9C%EA%B8%B0-2.-MongoDB%EB%A5%BC-%EA%BB%90%EB%8A%94%EB%8D%B0-AWS-%EB%B9%84%EC%9A%A9%EC%9D%80-%EC%99%9C-%ED%8F%AD%EC%A6%9D%ED%96%88%EC%9D%84%EA%B9%8C-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%A1%B0-%EB%8B%A8%EC%88%9C%ED%99%94%EC%99%80-300%EB%8B%AC%EB%9F%AC-%ED%99%98%EB%B6%88-%ED%9B%84%EA%B8%B0)
+- [아티워크&lpar;Artiwork&rpar; 개발기 - 1. 사용자 경험 개선](https://velog.io/@seobi-97/%EC%95%84%ED%8B%B0%EC%9B%8C%ED%81%ACArtiwork-%EA%B0%9C%EB%B0%9C%EA%B8%B0-1.-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%BD%ED%97%98-%EA%B0%9C%EC%84%A0)
+- [✨SIPE Meetup 내친소✨](https://velog.io/@seobi-97/SIPE-Meetup-%EB%82%B4%EC%B9%9C%EC%86%8C)
+- [✨AWSKRUG 프론트엔드 소모임 ✨](https://velog.io/@seobi-97/AWSKRUG-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%86%8C%EB%AA%A8%EC%9E%84)
+- [✨SIPE 네 번째 사담콘 참가 후기!✨](https://velog.io/@seobi-97/SIPE-%EB%84%A4-%EB%B2%88%EC%A7%B8-%EC%82%AC%EB%8B%B4%EC%BD%98-%EC%B0%B8%EA%B0%80-%ED%9B%84%EA%B8%B0)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🤔 Contact
