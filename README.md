@@ -37,7 +37,8 @@
 </p>
 
 ## ✨GitHub Stats
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=seobi-97&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=seobi-97&show_icons=true&theme=github_dark)
+
 
 ## 🚀 Featured Projects
 
